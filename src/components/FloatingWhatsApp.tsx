@@ -4,11 +4,11 @@ export const FloatingWhatsApp = (): JSX.Element => {
   return (
     <div className="fixed bottom-6 right-6 z-40">
       <a
-        href="https://wa.me/6281234567890?text=Halo%20Gemilang%20Construction%2C%20saya%20ingin%20konsultasi%20mengenai%20rencana%20pembangunan%20%2F%20renovasi%20%2F%20jasa%20las."
+        href="https://wa.me/6281228270717?text=Halo%20Gemilang%20Construction%2C%20saya%20ingin%20konsultasi%20mengenai%20rencana%20pembangunan%20%2F%20renovasi%20%2F%20jasa%20las."
         target="_blank"
         rel="noreferrer"
         className="group relative flex items-center gap-3 rounded-full bg-[#25D366] px-4 py-3.5 text-white shadow-2xl transition-all duration-300 hover:scale-105 hover:bg-[#20ba59]"
-        aria-label="Chat WhatsApp Konsultasi Gemilang Construction"
+        aria-label="Chat WhatsApp Konsultasi Gemilang Construction (0812-2827-0717)"
       >
         {/* Pulsing ring */}
         <span className="absolute -inset-1 rounded-full bg-[#25D366]/40 animate-ping opacity-75" />

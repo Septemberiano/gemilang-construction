@@ -85,8 +85,8 @@ export const ProjectModal = ({ project, onClose }: ProjectModalProps): JSX.Eleme
               Ingin pengerjaan serupa dari Gemilang Construction?
             </span>
             <a
-              href={`https://wa.me/6281234567890?text=${encodeURIComponent(
-                `Halo Gemilang Construction, saya tertarik dengan pengerjaan ${project.title} (${project.category}). Bisakah kita jadwalkan survei & konsultasi?`
+              href={`https://wa.me/6281228270717?text=${encodeURIComponent(
+                 `Halo Gemilang Construction, saya tertarik dengan pengerjaan ${project.title} (${project.category}). Bisakah kita jadwalkan survei & konsultasi?`
               )}`}
               target="_blank"
               rel="noreferrer"

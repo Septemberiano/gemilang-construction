@@ -18,7 +18,7 @@ export const ConsultationForm = (): JSX.Element => {
     const message = encodeURIComponent(
       `Halo Gemilang Construction, saya ${formData.name}. Saya ingin konsultasi mengenai ${formData.service} untuk lokasi di ${formData.location}. Mohon informasi dan penjadwalan survei.`
     );
-    window.open(`https://wa.me/6281234567890?text=${message}`, "_blank");
+    window.open(`https://wa.me/6281228270717?text=${message}`, "_blank");
   };
 
   return (

@@ -32,6 +32,17 @@ export const Footer = (): JSX.Element => {
             <p className="mt-3 text-sm text-[#64748b]">
               Solusi Terpercaya Bangun Rumah, Renovasi, &amp; Fabrikasi Las Besi / Baja.
             </p>
+            <div className="mt-2.5 flex items-center gap-2 text-xs font-medium text-[#64748b]">
+              <span>WhatsApp:</span>
+              <a
+                href="https://wa.me/6281228270717?text=Halo%20Gemilang%20Construction%2C%20saya%20ingin%20konsultasi."
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-[#0f172a] hover:text-[#3E5BA9] transition-colors"
+              >
+                0812-2827-0717
+              </a>
+            </div>
           </div>
 
           {/* Quick links & Copyright */}
