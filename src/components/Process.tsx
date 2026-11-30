@@ -29,7 +29,7 @@ export const Process = (): JSX.Element => {
               <article
                 key={step.number}
                 onClick={() => setActiveStep(idx)}
-                className={`rounded-2xl p-6 transition-all duration-300 cursor-pointer border ${
+                className={`flex flex-col rounded-2xl p-6 transition-all duration-300 cursor-pointer border ${
                   isSelected
                     ? "border-[#3E5BA9] bg-white shadow-xl scale-[1.02]"
                     : "border-[#e2e8f0] bg-white/70 hover:border-[#3E5BA9]/60 hover:bg-white hover:shadow-md"
@@ -52,12 +52,12 @@ export const Process = (): JSX.Element => {
                   {step.title}
                 </h3>
 
-                <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
+                <p className="mt-2 mb-6 text-sm leading-relaxed text-[#64748b]">
                   {step.description}
                 </p>
 
                 {/* Output Badge */}
-                <div className="mt-6 border-t border-[#e2e8f0] pt-4">
+                <div className="mt-auto border-t border-[#e2e8f0] pt-4">
                   <span className="block text-[10px] font-semibold uppercase tracking-wider text-[#3E5BA9]">
                     Output yang Diterima:
                   </span>

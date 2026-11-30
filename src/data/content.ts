@@ -8,6 +8,12 @@ import type {
   CommitmentItem,
   TestimonialItem,
 } from "../types/index.ts";
+import hotelNueveImg from "../assets/HOTEL NUEVE.png";
+import rumahAnu2Img from "../assets/RUMAH ANU (2).png";
+import rumahAnuP2Img from "../assets/RUMAH ANU P2.png";
+import rumahJongkeImg from "../assets/RUMAH JONGKE.png";
+import rumahLempuyanganImg from "../assets/RUMAH LEMPUYANGAN.png";
+import rumahMedelan1Img from "../assets/RUMAH MEDELAN1.png";
 
 export const navigationItems: NavItem[] = [
   { label: "Layanan", href: "#layanan" },
@@ -212,36 +218,130 @@ export const projects: ProjectItem[] = [
       style: "Heavy Steel & Railing Work",
     },
   },
+  {
+    id: "proj-9",
+    image: hotelNueveImg,
+    category: "BANGUN KOMERSIAL",
+    categoryKey: "komersial",
+    title: "Hotel Nueve",
+    description:
+      "Desain bangunan hotel 3 lantai bergaya klasik modern dengan fasad putih simetris, jendela grid hitam, dan area parkir terbuka di lantai dasar.",
+    specs: {
+      area: "3 Lantai (Komersial)",
+      duration: "Sesuai Kontrak",
+      location: "Yogyakarta & Sekitarnya",
+      style: "Classic Modern Boutique Hotel",
+    },
+  },
+  {
+    id: "proj-10",
+    image: rumahAnu2Img,
+    category: "BANGUN RUMAH",
+    categoryKey: "bangun-baru",
+    title: "Cluster Hunian Scandinavian",
+    description:
+      "Deretan rumah 2 lantai berkonsep Scandinavian modern dengan atap pelana tinggi, aksen kisi kayu hangat, bukaan kaca lebar, balkon kaca, dan kanopi carport.",
+    specs: {
+      area: "2 Lantai (Cluster)",
+      duration: "Sesuai Kontrak",
+      location: "Yogyakarta & Sekitarnya",
+      style: "Modern Scandinavian Gable",
+    },
+  },
+  {
+    id: "proj-11",
+    image: rumahAnuP2Img,
+    category: "BANGUN RUMAH",
+    categoryKey: "bangun-baru",
+    title: "Hunian Twin Modern Kontemporer",
+    description:
+      "Desain rumah kopel 2 lantai beratap limasan dengan perpaduan dinding terang, aksen woodplank di lantai atas, balkon railing kaca, dan kanopi carport.",
+    specs: {
+      area: "2 Lantai",
+      duration: "Sesuai Kontrak",
+      location: "Yogyakarta & Sekitarnya",
+      style: "Contemporary Modern Tropical",
+    },
+  },
+  {
+    id: "proj-12",
+    image: rumahJongkeImg,
+    category: "BANGUN RUMAH",
+    categoryKey: "bangun-baru",
+    title: "Rumah Tropis Modern Jongke",
+    description:
+      "Hunian 2 lantai berfasad putih bersih dengan aksen batu alam, teras luas, balkon lantai atas berpagar minimalis, serta area carport lapang.",
+    specs: {
+      area: "2 Lantai",
+      duration: "Sesuai Kontrak",
+      location: "Jongke, Sleman",
+      style: "Modern Tropical Stone Accent",
+    },
+  },
+  {
+    id: "proj-13",
+    image: rumahLempuyanganImg,
+    category: "BANGUN RUMAH",
+    categoryKey: "bangun-baru",
+    title: "Rumah Minimalis Lempuyangan",
+    description:
+      "Hunian 2 lantai kompak untuk lahan terbatas dengan atap miring plafon kayu, partisi laser cutting di balkon kaca, kisi vertikal, dan pagar roster modern.",
+    specs: {
+      area: "2 Lantai (Compact)",
+      duration: "Sesuai Kontrak",
+      location: "Lempuyangan, Yogyakarta",
+      style: "Compact Modern Minimalist",
+    },
+  },
+  {
+    id: "proj-14",
+    image: rumahMedelan1Img,
+    category: "BANGUN RUMAH",
+    categoryKey: "bangun-baru",
+    title: "Rumah Tropis Elegan Medelan",
+    description:
+      "Hunian 1 lantai beratap limasan dengan aksen dinding marmer alam, pagar batu candi kombinasi kisi kayu, taman depan asri, dan kanopi carport beton.",
+    specs: {
+      area: "1 Lantai",
+      duration: "Sesuai Kontrak",
+      location: "Medelan, Yogyakarta",
+      style: "Modern Tropical Natural Stone",
+    },
+  },
 ];
 
 export const steps: StepItem[] = [
   {
     number: "01",
     title: "Ceritakan rencana",
-    description: "Diskusikan visi ruang, kebutuhan las/bangun, lokasi lahan, dan estimasi anggaran Anda secara santai.",
+    description:
+      "Diskusikan kebutuhan ruang, gaya arsitektur bangunan, spesifikasi material pekerjaan arsitektur, lokasi pekerjaan, dan budget yang dimiliki.",
     duration: "1 - 2 Hari",
-    deliverable: "Ringkasan Kebutuhan & Estimasi Awal",
+    deliverable: "Dokumen pendukung perencanaan proyek",
   },
   {
     number: "02",
-    title: "Survei & perencanaan",
-    description: "Tinjau langsung pengukuran lokasi, analisis teknis struktur/material, serta pembuatan konsep desain 2D/3D.",
+    title: "Survei dan konsep awal",
+    description:
+      "Pengukuran langsung lokasi pekerjaan, analisa kebutuhan struktur (bila diperlukan), dan pembuatan denah serta konsep arsitektural.",
     duration: "1 - 2 Minggu",
-    deliverable: "Hasil Survei Lapangan & Konsep Desain",
+    deliverable: "Denah bangunan, tampak 3D, dan konsep arsitektural",
   },
   {
     number: "03",
-    title: "Sepakati anggaran",
-    description: "Penyusunan Rencana Anggaran Biaya (RAB) transparan per item pekerjaan, material, dan jadwal kontrak.",
-    duration: "3 - 5 Hari",
-    deliverable: "RAB Final, Spesifikasi Material & Kontrak",
+    title: "Perencanaan dan estimasi",
+    description:
+      "Pembuatan gambar kerja, spesifikasi teknis, analisa struktur (bila diperlukan), dan penyusunan Rencana Anggaran Biaya (RAB) serta Time Schedule.",
+    duration: "1 - 4 Minggu",
+    deliverable: "DED, Spesifikasi teknis, Analisa struktur, RAB, dan Time Schedule",
   },
   {
     number: "04",
-    title: "Mulai pengerjaan",
-    description: "Pekerjaan konstruksi / fabrikasi berjalan sesuai jadwal dengan pengawasan ahli dan laporan progres berkala.",
+    title: "Pelaksanaan dan serah terima",
+    description:
+      "Pekerjaan berjalan sesuai jadwal pelaksanaan (time schedule) dengan laporan progres berkala dan serah terima setelah progres mencapai 100% nilai kontrak dilanjutkan dengan masa pemeliharaan 1-6 bulan.",
     duration: "Sesuai Kontrak",
-    deliverable: "Laporan Mingguan & Serah Terima Kunci / Hasil Las",
+    deliverable: "Kontrak kerja, laporan progres pekerjaan, dan berita acara serah terima",
   },
 ];
 

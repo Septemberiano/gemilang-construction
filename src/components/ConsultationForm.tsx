@@ -137,7 +137,7 @@ export const ConsultationForm = (): JSX.Element => {
               >
                 {submitted
                   ? "✓ Formulir terkirim! Mengalihkan ke WhatsApp..."
-                  : "Mulai konsultasi gratis &nbsp;&nbsp;↗"}
+                  : "Mulai konsultasi gratis↗"}
               </button>
 
               <p className="mt-3 text-center text-[11px] text-[#64748b]">
